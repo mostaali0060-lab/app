@@ -1,0 +1,49 @@
+name: klaket_cine_app
+description: كلاكيت سينما - تطبيق مشاهدة الأفلام والمسلسلات
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  flutter_localizations:
+    sdk: flutter
+
+  # UI & Fonts
+  google_fonts: ^6.2.1
+  
+  # Images
+  cached_network_image: ^3.3.1
+  
+  # Slider / Carousel
+  carousel_slider: ^4.2.1
+  
+  # Icons
+  cupertino_icons: ^1.0.6
+  
+  # Smooth page indicator
+  smooth_page_indicator: ^1.1.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^3.0.0
+
+flutter:
+  uses-material-design: true
+  
+  assets:
+    - assets/images/
+    - assets/data/
+  
+  fonts:
+    - family: Cairo
+      fonts:
+        - asset: assets/fonts/Cairo-Regular.ttf
+        - asset: assets/fonts/Cairo-Bold.ttf
+          weight: 700
+        - asset: assets/fonts/Cairo-SemiBold.ttf
+          weight: 600
